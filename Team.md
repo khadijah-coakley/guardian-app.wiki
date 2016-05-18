@@ -52,8 +52,7 @@ Michael J.A. Davis is the head of branding at the National Institutes of Health 
 ###### Marquise McCoy, Public Relations Manager
 Mr. Marquise McCoy earned his B.S. from University of Miami where he majored in Media Management and Sport Administration. He is Program Manager at Hotwire PR, a global public relations agency with clients such as GoPro, Microsoft, Indeed, and Red Bull.
  
-###### Skyrocket
-###### Digital Branding Agency
+###### Skyrocket, Digital Branding Agency
 Skyrocket is the company’s design counsel, crafting a brand identity that communicates value and purpose. The agency hones in on product/market fit and highlight what makes us better than the competition. It catapults new businesses forward with a Minimum Viable Branding process, a lean method suited for when time and money are in short supply.
  
 
