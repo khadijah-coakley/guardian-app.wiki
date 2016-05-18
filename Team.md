@@ -18,7 +18,7 @@ Trained in black cultural studies, queer theory, religious studies, ethics and c
  
 
 
-#### Product Development
+### Product Development
 ##### Back-end Web and Mobile Application Development
  
 ###### Marcus Finley, Digital Director, Full-Stack Web and Mobile Application Developer
@@ -41,7 +41,9 @@ Ms. Khadijah Coakley is a user-experience designer, front-end developer and lead
 ###### Logan Smith, User Experience Designer
 Mr. Logan Smith is the eHealth lead in Uganda with the Clinton Health Access Initiative, managing software development, inter-NGO and governmental coordination, and initiatives to increase tech capacity in Uganda. Formerly a management consultant with Deloitte, he worked with Fortune 100 healthcare clients and international governments on projects around the world. Logan has also worked as a software developer and UX lead in Silicon Valley and is primarily contributing UX and technical assistance to SWAT.
  
-##### Public Relations
+
+
+### Public Relations
 ##### Branding, Market Positioning, Strategic Partners
  
 ###### Michael Davis, Brand Manager
