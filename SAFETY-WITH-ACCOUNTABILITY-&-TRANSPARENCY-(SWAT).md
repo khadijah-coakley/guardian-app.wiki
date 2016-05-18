@@ -1,4 +1,4 @@
-## SWAT - SAFETY WITH ACCOUNTABILITY & TRANSPARENCY (www.theswatapp.co )
+### SWAT - SAFETY WITH ACCOUNTABILITY & TRANSPARENCY (www.theswatapp.co )
 Our mission is to promote accountability of the American justice system by responding to and building on the recommendations of the President’s Task Force of 21st Century Policing by building trust & legitimacy within communities through the use of technology.
 
 We build tools that track police performance, reduce crime, and inform public policy. We do this by delivering a police-conduct reporting App and Database to community residents and policymakers, respectively.  
@@ -11,7 +11,7 @@ The SWAT app let’s you rate your experience with an officer, automates the pol
 
 Policymakers will use the Database to create data-driven policy that restores faith in law enforcement and improves community-police relations. Law enforcement agencies will use it to develop scenario-based training and influence nationwide curricula. Insurance companies will use the metadata to measure the liability of police forces and more accurately price premiums sold to its law enforcement clientele. 
 
-# OBJECTIVES
+### OBJECTIVES
 
 Address the needs of new users through on-boarding and improved account setup, in addition to the following considerations:
 
