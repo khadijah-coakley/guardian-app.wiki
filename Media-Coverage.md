@@ -1,3 +1,6 @@
+Media List
+https://docs.google.com/spreadsheets/d/1mA0FpXlRIhudRegPaSf3APXZwsfLrlxfoqi-YBiYXOc/edit
+
 * Fast Company: Mark Wilson (twitter: https://twitter.com/ctrlzee)
 * ThinkProgress: Carimah Wheat (twitter: https://twitter.com/CarimahWheat)
 * Engadget: Billy Steel (email: billy.steele@engadget.com) 
