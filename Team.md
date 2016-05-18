@@ -16,7 +16,9 @@ Cordis received a B.B.A. in Finance and graduated with honors from Howard Univer
 ###### Albert E. Smith, Jr., Grant Procurement Specialist
 Trained in black cultural studies, queer theory, religious studies, ethics and critical race theory, Albert Earnest Smith, Jr.’s passion for justice and equality sits in the nexus of academia, community development, public policy and grass-root activism. Additionally, Albert has cultivated relationships that have engendered foundational funding that has exceeded more than $1 million. These funds were issued to support various social justice initiatives in the city of Chicago and the state of Illinois.
  
-##### Product Development
+
+
+#### Product Development
 ##### Back-end Web and Mobile Application Development
  
 ###### Marcus Finley, Digital Director, Full-Stack Web and Mobile Application Developer
@@ -25,7 +27,9 @@ Mr. Marcus Finley graduated from Florida State University where he majored in Me
 ###### Isaiah Morrison, Senior Web Developer
 Mr. Isaiah Morrison has more than ten years experience in web development. He is currently Senior Web Developer at the National Institute of Health where he reinvented the online presence for the Office of Equity, Diversity, and Inclusion website.
  
-#### Product Design
+
+
+### Product Design
 ##### Front-end Development and User-Experience Design
  
 ###### Victor Zapanta, Lead User-Experience Designer and Front-end Developer
@@ -50,6 +54,9 @@ Mr. Marquise McCoy earned his B.S. from University of Miami where he majored in 
 ###### Digital Branding Agency
 Skyrocket is the company’s design counsel, crafting a brand identity that communicates value and purpose. The agency hones in on product/market fit and highlight what makes us better than the competition. It catapults new businesses forward with a Minimum Viable Branding process, a lean method suited for when time and money are in short supply.
  
+
+
+
 #### Advisory
 ##### Board of Advisors
  
