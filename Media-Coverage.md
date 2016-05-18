@@ -1,6 +1,6 @@
-*Fast Company: Mark Wilson (twitter: https://twitter.com/ctrlzee)
-*ThinkProgress: Carimah Wheat (twitter: https://twitter.com/CarimahWheat)
-*Engadget: Billy Steel (email: billy.steele@engadget.com) 
+* Fast Company: Mark Wilson (twitter: https://twitter.com/ctrlzee)
+* ThinkProgress: Carimah Wheat (twitter: https://twitter.com/CarimahWheat)
+* Engadget: Billy Steel (email: billy.steele@engadget.com) 
 
 #### Huffington Post: 
 * CNN: Jonathan Berryman (email: jberryman26@gmail.com) 
