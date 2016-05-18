@@ -1,8 +1,8 @@
 ## Executive Leadership
 Strategic Management
  
-#### Brandon Anderson
-#### Founder, Chief Executive Officer
+##### Brandon Anderson
+##### Founder, Chief Executive Officer
 Mr. Brandon Anderson is motivated by a desire to improve the quality of life for victims of systemic discrimination. He has a record of social justice activism, beginning with his involvement in appealing discharges under the military’s “Don’t Ask, Don’t Tell” policy. It was during his service in the U.S. Army as a satellite engineer that he began using technology as a problem-solving tool. Following the loss of his partner to police violence and realizing his own risk of victimization as a Black man, Brandon recognized an opportunity to integrate his skills with his commitment to the pursuit and attainment of justice. He is responsible for the company’s overall vision and business strategy. 
  
 Mr. Anderson is a Smithsonian American Ingenuity Award Nominee, a Georgetown University 1789 Scholar and was named one of 100 Black LGBTQ Leaders to Watch by the National Black Justice Coalition in 2015. He earned his B.A. in Sociology from Georgetown University. 
