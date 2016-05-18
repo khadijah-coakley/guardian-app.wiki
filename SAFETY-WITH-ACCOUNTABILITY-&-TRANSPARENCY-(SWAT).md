@@ -11,7 +11,7 @@ The SWAT app let’s you rate your experience with an officer, automates the pol
 
 Policymakers will use the Database to create data-driven policy that restores faith in law enforcement and improves community-police relations. Law enforcement agencies will use it to develop scenario-based training and influence nationwide curricula. Insurance companies will use the metadata to measure the liability of police forces and more accurately price premiums sold to its law enforcement clientele. 
 
-OBJECTIVES
+# OBJECTIVES
 
 Address the needs of new users through on-boarding and improved account setup, in addition to the following considerations:
 
@@ -32,7 +32,7 @@ Determine whether there is best practice and user expectation in this area.
 Determine the pain points with current culture and ways to address them. 
 
 
-TOOLS AND RESOURCES
+## TOOLS AND RESOURCES
 
 wireframes (first draft)
 technical requirements for app or responsive website
@@ -41,14 +41,14 @@ vision / mission (high level material)
 MVP feature list
 User interview candidates
 
-Competitors / Inspirations  
+## Competitors / Inspirations  
 
 A separate list of resources is available (and will be shared) to help with competitive analysis and additional market research. 
 
-TARGET TECHNOLOGY
+## TARGET TECHNOLOGY
 Responsive website that works well for phone, tablet and desktop usage.
 
-METHODS
+## METHODS
 Discovery and Research
 Competitive analysis
 User research
@@ -67,7 +67,7 @@ Prototype
 Usability testing and results
 Multiple prototype iterations
 
-EXPECTED DELIVERABLES
+## EXPECTED DELIVERABLES
 
 Key findings into competitors, best practices, user types and behaviour from user research and usability testing
 Key recommendations for improvement
@@ -76,9 +76,7 @@ User flows
 Interactive prototype
 A final presentation to the client which summarises the user experience work
 
-
-
-MAIN POINT OF CONTACT 
+## MAIN POINT OF CONTACT 
 
 Brandon Anderson
 Founder
