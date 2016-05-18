@@ -65,8 +65,8 @@ Skyrocket is the company’s design counsel, crafting a brand identity that comm
 ###### Anthony Cook, Esq., Advisory Board Member, General Counsel
 The Advisory Board consists of Georgetown University Law Professor Anthony E. Cook, a magna cum laude graduate of Princeton University’s Woodrow Wilson School of International Public Policy and graduate of Yale Law School. Prior to Georgetown University, Mr. Cook practiced venture capital and corporate law. Mr. Cook serves as the company’s general counsel.
  
-###### Legal
-###### Corporate Advisor
+### Legal
+##### Corporate Advisor
 
 ###### Foley & Lardner LLP
 Foley & Lardner LLP is an international law firm started in 1842. According to the American Lawyer, the firm ranked 39th on The American Lawyer’s 2011 AmLaw 100 rankings of U.S. law firms, with $633,000,000 in gross revenue in 2010. Foley & Lardner has served to establish the SWAT’s organizational foundation by drafting operating and employment agreements, non-disclosure agreements; and advising the company on legal risks, such as handling high sensitive data and ensuring that any proprietary technology and methodologies the company develops are protected and contribute to the long term value of SWAT.
