@@ -1,5 +1,5 @@
-### Executive Leadership
-### Strategic Management
+#### Executive Leadership
+#### Strategic Management
  
 ##### Brandon Anderson
 ##### Founder, Chief Executive Officer
