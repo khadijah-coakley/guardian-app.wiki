@@ -27,21 +27,20 @@ Trained in black cultural studies, queer theory, religious studies, ethics and c
 Mr. Marcus Finley graduated from Florida State University where he majored in Mechanical Engineering and Public Administration. Marcus is a certified Scrum Master with expert knowledge in a number of programming languages, user experience design and web/mobile application development. Marcus has managed over $2 million dollars of contracted technology development and strategy projects for 45 clients with an average size of $100,000 dollars.
  
 ###### Isaiah Morrison
-Senior Web Developer
+######Senior Web Developer
 Mr. Isaiah Morrison has more than ten years experience in web development. He is currently Senior Web Developer at the National Institute of Health where he reinvented the online presence for the Office of Equity, Diversity, and Inclusion website.
  
-##### Product Design
+#### Product Design
 ##### Front-end Development and User-Experience Design
  
 ###### Victor Zapanta
-Lead User-Experience Designer and Front-end Developer
+###### Lead User-Experience Designer and Front-end Developer
 Mr. Victor Zapanta is a user-experience designer who sometimes moonlights as a front-end developer. He is currently User Experience Designer at 18F, an agency that builds effective, user-centric digital services focused on the interaction between government and the people and businesses it serves. Victor joined 18F from the Consumer Financial Protection Bureau, where he helped build the agency's first digital presence and identity. He has also spent time working as a design and developer for a digital firm and for Barack Obama's web team during the 2008 presidential campaign. Victor earned a degree in techno-cultural studies from the University of California, Davis.
  
 ###### Khadijah Coakley
 ###### Front-end Developer, Product Development Strategist
 Ms. Khadijah Coakley is a user-experience designer, front-end developer and lead consultant for early-stage companies. Her present work may be summarized as “designing viable businesses around value-creating ideas”. Current areas of intense focus include visual design, information architecture, UI/UX, responsive web frameworks, agile web development and other front-end disciplines.
  
-
 ###### Logan Smith
 ###### User Experience Designer
 Mr. Logan Smith is the eHealth lead in Uganda with the Clinton Health Access Initiative, managing software development, inter-NGO and governmental coordination, and initiatives to increase tech capacity in Uganda. Formerly a management consultant with Deloitte, he worked with Fortune 100 healthcare clients and international governments on projects around the world. Logan has also worked as a software developer and UX lead in Silicon Valley and is primarily contributing UX and technical assistance to SWAT.
@@ -61,8 +60,7 @@ Mr. Marquise McCoy earned his B.S. from University of Miami where he majored in 
 ###### Digital Branding Agency
 Skyrocket is the company’s design counsel, crafting a brand identity that communicates value and purpose. The agency hones in on product/market fit and highlight what makes us better than the competition. It catapults new businesses forward with a Minimum Viable Branding process, a lean method suited for when time and money are in short supply.
  
-
-##### Advisory
+#### Advisory
 ##### Board of Advisors
  
 ###### Anthony Cook, Esq.
